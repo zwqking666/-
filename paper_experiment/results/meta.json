@@ -1,0 +1,14 @@
+{
+  "source": "02cb20eefabd520f95e7ba4d20534c79212435b3fb8ed7f76df76ee4c1752936",
+  "fold_seed": 2027,
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "python": "3.11.7",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "pandas": "3.0.3",
+  "xlrd": "2.0.2"
+}
